@@ -4,7 +4,7 @@
 |---|------|--------|
 | 1 | Foundation: Next.js 14 App Router, Tailwind tokens (#2130b7), fonts, layout, header/footer, asset pipeline, route stubs | DONE |
 | 2 | Motion kit: 13 GIF/WebM motion illustrations, MotionMedia, Reveal, CountUp (see SPEC-2-RESEARCH.md) | DONE |
-| 3 | Home | DONE |
+| 3 | Home: hero, proof, tabbed demos, 11 extensions, 2 modules, reviews slider, CTA (see SPEC-3-RESEARCH.md) | DONE |
 | 4 | Modules + Extensions | DONE |
 | 5 | Pricing | DONE |
 | 6 | Docs + Contact | DONE |

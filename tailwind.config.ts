@@ -43,6 +43,7 @@ const config: Config = {
       },
       transitionTimingFunction: { 'out-expo': 'cubic-bezier(.16,1,.3,1)' },
       keyframes: {
+        fade: { from: { opacity: '0' }, to: { opacity: '1' } },
         float: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-10px)' } },
         marquee: { from: { transform: 'translateX(0)' }, to: { transform: 'translateX(-50%)' } },
       },
