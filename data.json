@@ -373,5 +373,77 @@
         "Start with the documentation, which has setup guides for every feature. If you can't find an answer, send us a message through the contact form and we'll reply within one business day. Live chat isn't available yet."
       ]
     ]
+  },
+  "wooToolbox": {
+    "hero": {
+      "eyebrow": "Woo Toolbox for Divi + WooCommerce",
+      "title": "11 conversion features for your Divi store, one plugin",
+      "sub": "Create urgency, win back lost sales and grow every cart, with no code required. Turn on only what you need.",
+      "bullets": [
+        "Works with Divi 5",
+        "30-day money-back guarantee",
+        "Updates and human support included"
+      ]
+    },
+    "problem": {
+      "title": "Most shoppers who want to buy still leave",
+      "stats": [
+        {
+          "value": "70.22%",
+          "label": "of online shopping carts are abandoned",
+          "source": "Baymard Institute, average of 50 studies (updated Sept 2025)",
+          "url": "https://baymard.com/research/cart-abandonment-rate"
+        },
+        {
+          "value": "40%",
+          "label": "of shoppers leave because extra costs are too high",
+          "source": "Baymard Institute, as reported by WiserNotify (2026)",
+          "url": "https://www.wisernotify.com/blog/cart-abandonment-stats/"
+        }
+      ]
+    },
+    "roi": {
+      "title": "What could winning back a few lost carts be worth?",
+      "sub": "Adjust the numbers to your store. Defaults use Baymard's 70.22% average cart abandonment.",
+      "defaults": {
+        "orders": 200,
+        "aov": 60,
+        "abandonment": 70,
+        "winBack": 2
+      },
+      "note": "Illustrative estimate, not a guarantee. 'Win-back' is the share of abandoned carts you convert thanks to features such as Buy Now, free-shipping goal, stock and price-drop alerts. Your real result depends on your store and traffic.",
+      "sourceLabel": "Baymard cart abandonment average",
+      "sourceUrl": "https://baymard.com/research/cart-abandonment-rate"
+    },
+    "featureDocs": {
+      "buy-now": "woocommerce-buy-now-extension-quick-purchase-checkout-guide",
+      "variation-swatches": "woocommerce-variation-swatches-visual-product-options-guide",
+      "price-drop-notifier": "woocommerce-price-drop-notifier-automated-price-alerts-guide",
+      "product-stock-notifier": "woocommerce-product-stock-notifier-waitlist-restock-guide",
+      "live-visitor": "woocommerce-live-visitor-extension-setup-social-proof-guide",
+      "sales-activity-counter": "woocommerce-sales-activity-counter-recent-sales-proof-guide",
+      "quantity-progress-bar": "woocommerce-quantity-progress-bar-stock-urgency-display-guide",
+      "sticky-product": "woocommerce-sticky-product-extension-sticky-quick-buy-bar-guide",
+      "free-shipping-threshold": "woocommerce-free-shipping-threshold-bar-setup-customization-guide",
+      "share-cart": "woocommerce-share-cart-extension-cart-link-sharing-guide",
+      "call-request": "how-to-set-up-and-manage-call-requests-in-woocommerce"
+    },
+    "useCases": [
+      {
+        "plan": "individual",
+        "who": "One store",
+        "text": "Add the features to a single Divi WooCommerce shop. Pay once a year."
+      },
+      {
+        "plan": "business",
+        "who": "Agencies & freelancers",
+        "text": "Use it on unlimited client sites, with a year of updates and support."
+      },
+      {
+        "plan": "agency",
+        "who": "Long-term builders",
+        "text": "Pay once. Unlimited sites with lifetime updates and support."
+      }
+    ]
   }
 }

@@ -8,7 +8,7 @@
 | 4 | Modules + Extensions pages: search, category filter, motion demos, deep links (see SPEC-4-RESEARCH.md) | DONE |
 | 5 | Pricing: exact divimise.com plans + price-comparison section, all content in data.json | DONE |
 | 6 | Docs (13 guides, markdown folders, search, sidebar, TOC) + Contact (routed form, FAQ, support cards) | DONE |
-| 7 | Woo Toolbox landing | DONE |
+| 7 | Woo Toolbox landing: sourced problem stats, 11-feature deep-dive, ROI calculator, price comparison, plans + promo, sticky buy bar | DONE |
 | 8 | 404 layouts landing | DONE |
 | 9 | SEO (JSON-LD, sitemap, robots) | DONE |
 
