@@ -16,7 +16,7 @@ export default function Page() {
       <JsonLd name="Woo Toolbox" price={String(ENTRY_PRICE)} />
       <section className="section bg-hero-radial pt-32 md:pt-40"><div className="container">
         <PromoBanner />
-        <Head eyebrow={P.eyebrow} title={P.title} sub={P.sub} />
+        <Head h1 eyebrow={P.eyebrow} title={P.title} sub={P.sub} />
         <div className="mt-14"><PricingPlans /></div>
         <ul className="mt-20 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">{P.includes.map((x) => { const I = ICONS[x.icon]; return <li key={x.title} className="card p-6"><span className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-50 text-brand">{I && <I className="h-5 w-5" aria-hidden="true" />}</span><h3 className="mt-4 font-semibold">{x.title}</h3><p className="mt-2 text-sm text-ink-soft">{x.text}</p></li>; })}</ul>
       </div></section>

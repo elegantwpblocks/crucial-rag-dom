@@ -10,7 +10,7 @@
 | 6 | Docs (13 guides, markdown folders, search, sidebar, TOC) + Contact (routed form, FAQ, support cards) | DONE |
 | 7 | Woo Toolbox landing: sourced problem stats, 11-feature deep-dive, ROI calculator, price comparison, plans + promo, sticky buy bar | DONE |
 | 8 | 404 Free Layouts for Divi 5: generated animated 404 layout (SVG to GIF/WebM), anatomy, how-to, data-driven download | DONE (needs real layout file) |
-| 9 | SEO (JSON-LD, sitemap, robots) | DONE |
+| 9 | SEO + performance + a11y pass: audit script (22/22 pages clean), h1s, titles, canonicals, JSON-LD, 404 page, manifest, headers, contrast | DONE |
 
 ## Asset map (public/images)
 - brand/: logo, logo-light; favicons in public/ and app/icon.png

@@ -17,9 +17,9 @@ const config: Config = {
           500: '#4b5ad6', 600: '#2130b7', 700: '#1a2796', 800: '#162078', 900: '#121a5c', 950: '#0b1038',
           DEFAULT: '#2130b7',
         },
-        ink: { DEFAULT: '#0e1330', soft: '#4a5070', muted: '#7a8099' },
+        ink: { DEFAULT: '#0e1330', soft: '#4a5070', muted: '#636a86' },
         surface: { DEFAULT: '#ffffff', alt: '#f6f7fd', line: '#e4e7f5' },
-        success: '#12a150',
+        success: '#0b7a3b',
         warn: '#f5a524',
       },
       fontFamily: {

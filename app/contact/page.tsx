@@ -14,7 +14,7 @@ export default function Page() {
   return (
     <>
       <section className="section bg-hero-radial pt-32 md:pt-40"><div className="container">
-        <Head eyebrow={C.eyebrow} title={C.title} sub={C.sub} />
+        <Head h1 eyebrow={C.eyebrow} title={C.title} sub={C.sub} />
         <ul className="mx-auto mt-14 grid max-w-5xl gap-6 md:grid-cols-3">{C.cards.map((c, i) => { const I = ICONS[c.icon]; return (
           <li key={c.title}><Reveal delay={i * 0.06} className="h-full"><Link href={c.href} {...(c.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})} className="card card-hover group flex h-full flex-col p-6">
             <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-50 text-brand transition group-hover:bg-brand group-hover:text-white">{I && <I className="h-5 w-5" aria-hidden="true" />}</span>

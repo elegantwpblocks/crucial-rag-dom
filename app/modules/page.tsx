@@ -14,7 +14,7 @@ export default function Page() {
   return (
     <>
       <section className="section bg-hero-radial pt-32 md:pt-40"><div className="container">
-        <Head eyebrow="2 Divi modules" title="Design product listings visually" sub="Style every card element with Divi’s own design controls — no CSS needed." />
+        <Head h1 eyebrow="2 Divi modules" title="Design product listings visually" sub="Style every card element with Divi’s own design controls — no CSS needed." />
         <div className="mt-16 space-y-24">{MODS.map((m, i) => (
           <div key={m.id} id={m.id} className="grid items-center gap-10 lg:grid-cols-2">
             <Reveal className={i % 2 ? 'lg:order-2' : ''}><h2 className="text-display-md">{m.name}</h2><p className="mt-3 text-lg text-ink-soft">{m.lead}</p><ul className="mt-6 space-y-3">{m.pts.map((p) => <li key={p} className="flex gap-3"><Check className="mt-0.5 h-5 w-5 shrink-0 text-success" aria-hidden="true" /><span>{p}</span></li>)}</ul></Reveal>

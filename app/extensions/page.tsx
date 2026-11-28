@@ -10,7 +10,7 @@ export default function Page() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
       <section className="section bg-hero-radial pt-32 md:pt-40"><div className="container">
-        <Head eyebrow="11 extensions" title="Conversion features, one toggle away" sub="Every extension has its own on/off switch and settings, so your store only loads what it uses." />
+        <Head h1 eyebrow="11 extensions" title="Conversion features, one toggle away" sub="Every extension has its own on/off switch and settings, so your store only loads what it uses." />
         <div className="mt-12"><ExtensionsExplorer /></div>
       </div></section>
       <CtaBand />
