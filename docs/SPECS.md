@@ -1,0 +1,24 @@
+# DiviMise Site — Build Plan (one spec at a time)
+
+| # | Spec | Status |
+|---|------|--------|
+| 1 | Foundation: Next.js 14 App Router, Tailwind tokens (#2130b7), fonts, layout, header/footer, asset pipeline, route stubs | DONE |
+| 2 | Motion kit: 13 GIF/WebM motion illustrations, MotionMedia, Reveal, CountUp (see SPEC-2-RESEARCH.md) | DONE |
+| 3 | Home | DONE |
+| 4 | Modules + Extensions | DONE |
+| 5 | Pricing | DONE |
+| 6 | Docs + Contact | DONE |
+| 7 | Woo Toolbox landing | DONE |
+| 8 | 404 layouts landing | DONE |
+| 9 | SEO (JSON-LD, sitemap, robots) | DONE |
+
+## Asset map (public/images)
+- brand/: logo, logo-light; favicons in public/ and app/icon.png
+- products/: Woo Toolbox featured (1426x796), modules, extensions, square, company logo
+- features/: 04-14 extension screenshots (Buy Now ... Call Request) — contain dummy WooCommerce products
+- modules/: 01 Product Grid, 02 Product Carousel, 03 card layout settings (Divi builder)
+
+## Rule for motion illustrations (Spec 2)
+The supplied screenshots show dummy Woo sample products (e.g. "Album"). Motion illustrations will be
+built as live React/CSS mockups with real-world product titles, prices and generated SVG product art,
+animated by a scripted cursor (move → click → state change) and scroll-linked reveals.
