@@ -5,6 +5,7 @@ import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import { NAV } from '@/lib/site';
+import { ENTRY_PRICE } from '@/lib/data';
 import { Button } from '@/components/ui/Button';
 import { cn } from '@/lib/cn';
 
@@ -49,7 +50,7 @@ export function Header() {
             );
           })}
         </nav>
-        <div className="hidden lg:block"><Button href="/woo-toolbox">Get Woo Toolbox</Button></div>
+        <div className="hidden lg:block"><Button href="/pricing">Grab Now at ${ENTRY_PRICE}</Button></div>
         <button className="rounded-lg p-2 lg:hidden" aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open} aria-controls="mobile-nav" onClick={() => setOpen(!open)}>
           {open ? <X /> : <Menu />}
         </button>
@@ -57,7 +58,7 @@ export function Header() {
       {open && (
         <nav id="mobile-nav" aria-label="Mobile" className="container flex h-[calc(100dvh-4rem)] flex-col gap-1 pt-4 lg:hidden">
           {NAV.map((n) => <Link key={n.href} href={n.href} className="rounded-xl px-3 py-3 font-display text-xl font-semibold hover:bg-brand-50">{n.label}</Link>)}
-          <Button href="/woo-toolbox" size="lg" className="mt-4">Get Woo Toolbox</Button>
+          <Button href="/pricing" size="lg" className="mt-4">Grab Now at ${ENTRY_PRICE}</Button>
         </nav>
       )}
     </header>

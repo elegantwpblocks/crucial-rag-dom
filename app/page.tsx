@@ -9,6 +9,7 @@ import { JsonLd } from '@/components/ui/JsonLd';
 import { ShowcaseTabs } from '@/components/sections/ShowcaseTabs';
 import { Testimonials } from '@/components/sections/Testimonials';
 import { EXTENSIONS, MODULES } from '@/lib/content';
+import { PriceComparison } from '@/components/sections/PriceComparison';
 
 /** Section order follows research: Hero → Proof → Showcase → Benefits/Features → Modules → Reviews → single CTA. */
 export default function Home() {
@@ -37,6 +38,7 @@ export default function Home() {
         <ul className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{EXTENSIONS.map((e, i) => (
           <li key={e.slug}><Reveal delay={(i % 3) * 0.06} className="h-full"><Link href={`/extensions#${e.slug}`} className="card card-hover group flex h-full gap-4 p-5"><span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-50 text-brand transition group-hover:bg-brand group-hover:text-white"><e.icon className="h-5 w-5" aria-hidden="true" /></span><span><h3 className="font-semibold">{e.name}</h3><p className="mt-1 text-sm text-ink-soft">{e.blurb}</p></span></Link></Reveal></li>))}</ul>
       </div></section>
+      <PriceComparison />
       <section className="section"><div className="container">
         <Head eyebrow="2 modules" title="Design your product listings visually" />
         <div className="mt-12 grid gap-8 md:grid-cols-2">{MODULES.map((m) => <Reveal key={m.slug}><MotionMedia slug={m.slug} ratio={m.slug === 'product-grid' ? '1374/595' : '1286/577'} /><h3 className="mt-4 text-xl font-semibold">{m.name}</h3><p className="text-ink-soft">{m.blurb}</p></Reveal>)}</div>

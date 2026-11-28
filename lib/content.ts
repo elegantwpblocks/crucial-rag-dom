@@ -22,8 +22,6 @@ export const MODULES = [
   { slug: 'product-grid', name: 'Product Grid', blurb: 'Design WooCommerce grids visually in the Divi builder.' },
   { slug: 'product-carousel', name: 'Product Carousel', blurb: 'Swipeable product sliders with full Divi design control.' },
 ] as const;
-// Real reviews only. Placeholders render in development to preview layout and are hidden in production.
-export const REVIEWS: { quote: string; name: string; role: string }[] = process.env.NODE_ENV === 'production' ? [] : [
-  { quote: 'PLACEHOLDER — replace with a real customer review.', name: 'Customer name', role: 'Role, Company' },
-  { quote: 'PLACEHOLDER — second real review goes here.', name: 'Customer name', role: 'Role, Company' },
-];
+import { DATA } from '@/lib/data';
+/** Reviews come from data.json (as shown on divimise.com). Edit them there. */
+export const REVIEWS: { quote: string; name: string; role: string }[] = DATA.reviews;

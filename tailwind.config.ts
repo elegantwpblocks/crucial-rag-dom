@@ -1,4 +1,5 @@
 import type { Config } from 'tailwindcss';
+// eslint-disable-next-line @typescript-eslint/no-require-imports
 
 /**
  * DESIGN TOKENS — everything centres on brand-600 (#2130b7).
@@ -50,6 +51,6 @@ const config: Config = {
       animation: { float: 'float 6s ease-in-out infinite', marquee: 'marquee 40s linear infinite' },
     },
   },
-  plugins: [],
+  plugins: [require('@tailwindcss/typography')],
 };
 export default config;
