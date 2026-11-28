@@ -24,7 +24,7 @@ export default function Home() {
             <p className="mt-5 max-w-xl text-lg text-ink-soft">Add Buy Now, swatches, stock urgency, price-drop alerts and more to your Divi store. Switch each feature on with a single toggle.</p>
             <div className="mt-8 flex flex-wrap items-center gap-5"><Button href="/woo-toolbox" size="lg">Get Woo Toolbox</Button><Link href="/extensions" className="group inline-flex items-center gap-1 font-semibold text-brand">See every feature <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" aria-hidden="true" /></Link></div>
           </Reveal>
-          <Reveal delay={0.12}><div className="animate-float"><MotionMedia slug="variation-swatches" className="shadow-lift" /></div></Reveal>
+          <Reveal delay={0.12}><MotionMedia slug="hero-scene" ratio="960/612" className="shadow-lift" /></Reveal>
         </div>
       </section>
       <section aria-label="At a glance" className="border-y border-surface-line bg-surface-alt py-8">
