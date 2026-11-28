@@ -445,5 +445,102 @@
         "text": "Pay once. Unlimited sites with lifetime updates and support."
       }
     ]
+  },
+  "layouts404": {
+    "eyebrow": "Free for Divi 5",
+    "title": "404 Free Layouts for Divi 5",
+    "sub": "Turn dead ends into brand moments. A clear message, a search box, helpful links and one call to action, with a little motion to keep visitors on your site.",
+    "downloadUrl": "",
+    "downloadLabel": "Download free layout",
+    "comingSoonLabel": "Get notified when it's ready",
+    "comingSoonHref": "/contact",
+    "items": [
+      {
+        "id": "cart-lost",
+        "name": "Lost Cart",
+        "motion": "404-layout",
+        "blurb": "A shopping cart that drifted off between the 4s, a magnifier sweeping the page, a live search box and quick links back to your best pages.",
+        "tags": [
+          "Search box",
+          "Quick links",
+          "Primary CTA",
+          "Subtle motion"
+        ]
+      }
+    ],
+    "anatomy": [
+      {
+        "icon": "MessageSquare",
+        "title": "Clear message",
+        "text": "Visitors instantly see what happened, in plain words with a friendly tone."
+      },
+      {
+        "icon": "Search",
+        "title": "Search box",
+        "text": "Lets people look for what they came for without leaving your site."
+      },
+      {
+        "icon": "Link2",
+        "title": "Helpful links",
+        "text": "Quick links to your most-visited pages keep the visit going."
+      },
+      {
+        "icon": "MousePointerClick",
+        "title": "One clear action",
+        "text": "A single button back to your homepage, with room to add an offer or signup."
+      },
+      {
+        "icon": "Sparkles",
+        "title": "Subtle brand motion",
+        "text": "Gentle animation adds personality without taking over the page."
+      },
+      {
+        "icon": "ShieldCheck",
+        "title": "Real 404 status",
+        "text": "Used as your Theme Builder 404 template, the page still returns a proper 404 status."
+      }
+    ],
+    "stat": {
+      "value": "57.5%",
+      "label": "drop in desktop conversion rate after a single 404 error in a Google Merch Shop study (3.36% to 1.86%)",
+      "source": "Reported by Kontent.ai",
+      "url": "https://kontent.ai/blog/best-404-page-examples"
+    },
+    "steps": [
+      {
+        "title": "Download the layout",
+        "text": "Save the layout file from this page."
+      },
+      {
+        "title": "Import it in Divi",
+        "text": "Open the Divi Library and import the file."
+      },
+      {
+        "title": "Assign it to your 404 page",
+        "text": "In Theme Builder, add a template for the 404 Page and choose the imported layout."
+      },
+      {
+        "title": "Make it yours",
+        "text": "Swap the text, colors, logo and links to match your brand."
+      }
+    ],
+    "faq": [
+      [
+        "Is the layout free?",
+        "Yes. 404 Free Layouts for Divi 5 is free to download."
+      ],
+      [
+        "Do I need Divi 5?",
+        "The layouts are built for Divi 5."
+      ],
+      [
+        "Will it return a real 404 status?",
+        "When you assign it as the 404 Page template in Divi's Theme Builder, WordPress still serves it with a 404 status, so search engines understand the page is missing."
+      ],
+      [
+        "Can I change the design?",
+        "Yes. Every element is editable in the Divi Builder: text, colors, buttons, links and the animation."
+      ]
+    ]
   }
 }
