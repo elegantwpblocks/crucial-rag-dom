@@ -17,22 +17,101 @@
     "guaranteeNote": "Updates and support included",
     "ctaLabel": "GET STARTED",
     "plans": [
-      { "id": "individual", "name": "Individual", "price": 29, "originalPrice": 49, "billing": "Billed Annually", "highlighted": false, "checkoutUrl": "https://checkout.freemius.com/plugin/45534/plan/80205/", "features": ["Use on 1 website", "1-year updates & human support", "Native Divi 5 Compatibility", "All Features Included"], "sites": "1 website", "updates": "1 year" },
-      { "id": "business", "name": "Business", "price": 54, "originalPrice": 119, "billing": "Billed Annually", "highlighted": true, "checkoutUrl": "https://checkout.freemius.com/plugin/45534/plan/80206/", "features": ["Use on Unlimited websites", "1-year updates & human support", "Native Divi 5 Compatibility", "All Features Included"], "sites": "Unlimited websites", "updates": "1 year" },
-      { "id": "agency", "name": "Agency", "price": 99, "originalPrice": 199, "billing": "Billed one time", "highlighted": false, "checkoutUrl": "https://checkout.freemius.com/plugin/45534/plan/80207/", "features": ["Use on Unlimited websites", "Lifetime updates & human support", "Native Divi 5 Compatibility", "All Features Included"], "sites": "Unlimited websites", "updates": "Lifetime" }
+      {
+        "id": "individual",
+        "name": "Individual",
+        "price": 29,
+        "originalPrice": 49,
+        "billing": "Billed Annually",
+        "highlighted": false,
+        "checkoutUrl": "https://checkout.freemius.com/plugin/45534/plan/80205/",
+        "features": [
+          "Use on 1 website",
+          "1-year updates & human support",
+          "Native Divi 5 Compatibility",
+          "All Features Included"
+        ],
+        "sites": "1 website",
+        "updates": "1 year"
+      },
+      {
+        "id": "business",
+        "name": "Business",
+        "price": 54,
+        "originalPrice": 119,
+        "billing": "Billed Annually",
+        "highlighted": true,
+        "checkoutUrl": "https://checkout.freemius.com/plugin/45534/plan/80206/",
+        "features": [
+          "Use on Unlimited websites",
+          "1-year updates & human support",
+          "Native Divi 5 Compatibility",
+          "All Features Included"
+        ],
+        "sites": "Unlimited websites",
+        "updates": "1 year"
+      },
+      {
+        "id": "agency",
+        "name": "Agency",
+        "price": 99,
+        "originalPrice": 199,
+        "billing": "Billed one time",
+        "highlighted": false,
+        "checkoutUrl": "https://checkout.freemius.com/plugin/45534/plan/80207/",
+        "features": [
+          "Use on Unlimited websites",
+          "Lifetime updates & human support",
+          "Native Divi 5 Compatibility",
+          "All Features Included"
+        ],
+        "sites": "Unlimited websites",
+        "updates": "Lifetime"
+      }
     ],
     "includes": [
-      { "icon": "Smartphone", "title": "Responsive Themes", "text": "Every feature and module is built to look and work great on desktop, tablet and mobile, so shoppers get a smooth experience on any device." },
-      { "icon": "SlidersHorizontal", "title": "Easy Customization", "text": "Turn each feature on or off and adjust its settings. Match colors, text and layout to your brand without writing code." },
-      { "icon": "LifeBuoy", "title": "Developer Support", "text": "Get help from the team that built Woo Toolbox. Ask a question and we will reply within one business day." },
-      { "icon": "RefreshCw", "title": "Always Compatible", "text": "Regular updates keep Woo Toolbox working with the latest versions of Divi and WooCommerce." }
+      {
+        "icon": "Smartphone",
+        "title": "Responsive Themes",
+        "text": "Every feature and module is built to look and work great on desktop, tablet and mobile, so shoppers get a smooth experience on any device."
+      },
+      {
+        "icon": "SlidersHorizontal",
+        "title": "Easy Customization",
+        "text": "Turn each feature on or off and adjust its settings. Match colors, text and layout to your brand without writing code."
+      },
+      {
+        "icon": "LifeBuoy",
+        "title": "Developer Support",
+        "text": "Get help from the team that built Woo Toolbox. Ask a question and we will reply within one business day."
+      },
+      {
+        "icon": "RefreshCw",
+        "title": "Always Compatible",
+        "text": "Regular updates keep Woo Toolbox working with the latest versions of Divi and WooCommerce."
+      }
     ],
     "faq": [
-      ["What is included in every plan?", "Every plan includes all 11 features and the modules. Plans differ only by the number of websites and the update period."],
-      ["What is the difference between the plans?", "Individual covers 1 website with 1 year of updates and support. Business covers unlimited websites with 1 year of updates and support. Agency covers unlimited websites with lifetime updates and support, paid once."],
-      ["Is there a money-back guarantee?", "Yes. Every plan is covered by a 30-day money-back guarantee."],
-      ["How fast does support reply?", "Ask a question and we will reply within one business day."],
-      ["How are licenses and downloads handled?", "Purchases, license keys and downloads are managed through Freemius, from your customer account."]
+      [
+        "What is included in every plan?",
+        "Every plan includes all 11 features and the modules. Plans differ only by the number of websites and the update period."
+      ],
+      [
+        "What is the difference between the plans?",
+        "Individual covers 1 website with 1 year of updates and support. Business covers unlimited websites with 1 year of updates and support. Agency covers unlimited websites with lifetime updates and support, paid once."
+      ],
+      [
+        "Is there a money-back guarantee?",
+        "Yes. Every plan is covered by a 30-day money-back guarantee."
+      ],
+      [
+        "How fast does support reply?",
+        "Ask a question and we will reply within one business day."
+      ],
+      [
+        "How are licenses and downloads handled?",
+        "Purchases, license keys and downloads are managed through Freemius, from your customer account."
+      ]
     ]
   },
   "comparison": {
@@ -43,30 +122,256 @@
     "currency": "$",
     "footnote": "Competitor prices are public 1-year list prices collected on 28 Nov 2026 from each vendor's page (linked) and can change. Where one plugin covers several features it is counted once. Woo Toolbox price is the Individual plan, billed annually, as listed on the pricing page.",
     "items": [
-      { "icon": "Zap", "features": ["Buy Now"], "plugin": "Quick Buy Now Button for WooCommerce", "vendor": "WooCommerce.com", "price": 39, "url": "https://woocommerce.com/products/quick-buy-now-button-for-woocommerce/" },
-      { "icon": "Palette", "features": ["Variation Swatches"], "plugin": "Variation Swatches and Photos for WooCommerce", "vendor": "WooCommerce.com", "price": 99, "url": "https://woocommerce.com/products/variation-swatches-and-photos/" },
-      { "icon": "BellRing", "features": ["Price Drop Notifier", "Product Stock Notifier"], "plugin": "Back in Stock and Price Alert for WooCommerce", "vendor": "WooCommerce.com", "price": 49, "url": "https://woocommerce.com/de/products/back-in-stock-and-price-alert/" },
-      { "icon": "Eye", "features": ["Live Visitor", "Sales Activity Counter"], "plugin": "Smart Social Proof and FOMO for WooCommerce", "vendor": "WooCommerce.com", "price": 29, "url": "https://woocommerce.com/products/smart-social-proof-and-fomo" },
-      { "icon": "BarChart3", "features": ["Quantity Progress Bar"], "plugin": "Sales Countdown Timer for WooCommerce", "vendor": "WooCommerce.com", "price": 49, "url": "https://woocommerce.com/products/sales-countdown-timer-for-woocommerce/" },
-      { "icon": "Pin", "features": ["Sticky Product"], "plugin": "Sticky Cart for WooCommerce", "vendor": "WooCommerce.com", "price": 29, "url": "https://woocommerce.com/products/sticky-cart-for-woocommerce/" },
-      { "icon": "Truck", "features": ["Free Shipping Threshold"], "plugin": "Free Shipping Progress Bar for WooCommerce", "vendor": "WooCommerce.com", "price": 29, "url": "https://woocommerce.com/products/free-shipping-bar/" },
-      { "icon": "Share2", "features": ["Share Cart"], "plugin": "Save & Share Cart for WooCommerce", "vendor": "WooCommerce.com", "price": 49, "url": "https://woocommerce.com/products/save-share-cart/" },
-      { "icon": "PhoneCall", "features": ["Call Request"], "plugin": "Request a Callback for WooCommerce", "vendor": "WooCommerce.com", "price": 39, "url": "https://woocommerce.com/nl/products/request-a-callback/" },
-      { "icon": "LayoutGrid", "features": ["Product Grid module", "Product Carousel module"], "plugin": "Divi WooCommerce Extended", "vendor": "Divi Extended", "price": 99, "url": "https://diviextended.com/product/divi-woocommerce-extended/" }
+      {
+        "icon": "Zap",
+        "features": [
+          "Buy Now"
+        ],
+        "plugin": "Quick Buy Now Button for WooCommerce",
+        "vendor": "WooCommerce.com",
+        "price": 39,
+        "url": "https://woocommerce.com/products/quick-buy-now-button-for-woocommerce/"
+      },
+      {
+        "icon": "Palette",
+        "features": [
+          "Variation Swatches"
+        ],
+        "plugin": "Variation Swatches and Photos for WooCommerce",
+        "vendor": "WooCommerce.com",
+        "price": 99,
+        "url": "https://woocommerce.com/products/variation-swatches-and-photos/"
+      },
+      {
+        "icon": "BellRing",
+        "features": [
+          "Price Drop Notifier",
+          "Product Stock Notifier"
+        ],
+        "plugin": "Back in Stock and Price Alert for WooCommerce",
+        "vendor": "WooCommerce.com",
+        "price": 49,
+        "url": "https://woocommerce.com/de/products/back-in-stock-and-price-alert/"
+      },
+      {
+        "icon": "Eye",
+        "features": [
+          "Live Visitor",
+          "Sales Activity Counter"
+        ],
+        "plugin": "Smart Social Proof and FOMO for WooCommerce",
+        "vendor": "WooCommerce.com",
+        "price": 29,
+        "url": "https://woocommerce.com/products/smart-social-proof-and-fomo"
+      },
+      {
+        "icon": "BarChart3",
+        "features": [
+          "Quantity Progress Bar"
+        ],
+        "plugin": "Sales Countdown Timer for WooCommerce",
+        "vendor": "WooCommerce.com",
+        "price": 49,
+        "url": "https://woocommerce.com/products/sales-countdown-timer-for-woocommerce/"
+      },
+      {
+        "icon": "Pin",
+        "features": [
+          "Sticky Product"
+        ],
+        "plugin": "Sticky Cart for WooCommerce",
+        "vendor": "WooCommerce.com",
+        "price": 29,
+        "url": "https://woocommerce.com/products/sticky-cart-for-woocommerce/"
+      },
+      {
+        "icon": "Truck",
+        "features": [
+          "Free Shipping Threshold"
+        ],
+        "plugin": "Free Shipping Progress Bar for WooCommerce",
+        "vendor": "WooCommerce.com",
+        "price": 29,
+        "url": "https://woocommerce.com/products/free-shipping-bar/"
+      },
+      {
+        "icon": "Share2",
+        "features": [
+          "Share Cart"
+        ],
+        "plugin": "Save & Share Cart for WooCommerce",
+        "vendor": "WooCommerce.com",
+        "price": 49,
+        "url": "https://woocommerce.com/products/save-share-cart/"
+      },
+      {
+        "icon": "PhoneCall",
+        "features": [
+          "Call Request"
+        ],
+        "plugin": "Request a Callback for WooCommerce",
+        "vendor": "WooCommerce.com",
+        "price": 39,
+        "url": "https://woocommerce.com/nl/products/request-a-callback/"
+      },
+      {
+        "icon": "LayoutGrid",
+        "features": [
+          "Product Grid module",
+          "Product Carousel module"
+        ],
+        "plugin": "Divi WooCommerce Extended",
+        "vendor": "Divi Extended",
+        "price": 99,
+        "url": "https://diviextended.com/product/divi-woocommerce-extended/"
+      }
     ]
   },
   "reviews": [
-    { "quote": "Swatches made our variable products easier to buy", "name": "Store owner", "role": "" },
-    { "quote": "Visitors now come back when prices drop", "name": "eCommerce manager", "role": "" },
-    { "quote": "A simple way to nudge larger carts", "name": "Divi freelancer", "role": "" }
+    {
+      "quote": "Swatches made our variable products easier to buy",
+      "name": "Store owner",
+      "role": ""
+    },
+    {
+      "quote": "Visitors now come back when prices drop",
+      "name": "eCommerce manager",
+      "role": ""
+    },
+    {
+      "quote": "A simple way to nudge larger carts",
+      "name": "Divi freelancer",
+      "role": ""
+    }
   ],
   "docs": {
     "title": "Documentation",
     "intro": "Setup guides and settings references for every Woo Toolbox extension and module.",
     "searchPlaceholder": "Search documentation…",
     "categories": [
-      { "id": "extension", "label": "Extensions", "order": 1 },
-      { "id": "module", "label": "Modules", "order": 2 }
+      {
+        "id": "extension",
+        "label": "Extensions",
+        "order": 1
+      },
+      {
+        "id": "module",
+        "label": "Modules",
+        "order": 2
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "We'd Love to Hear From You",
+    "sub": "Questions before you buy, a problem with the plugin, or an idea for a new feature? Send us a message and we will reply within one business day.",
+    "responseTime": "within one business day",
+    "email": "",
+    "formWebhookNote": "Set CONTACT_WEBHOOK_URL (see .env.example). Add a public support email below to show a fallback address.",
+    "cards": [
+      {
+        "icon": "LogIn",
+        "title": "My Account",
+        "text": "Manage your licenses, download the latest version of Woo Toolbox, and view your invoices and billing, all in one place.",
+        "href": "https://divimise.com/members",
+        "label": "Open my account",
+        "external": true
+      },
+      {
+        "icon": "LifeBuoy",
+        "title": "Get Support",
+        "text": "Have a question or a problem? Send us a message and the developers who built Woo Toolbox will reply within one business day.",
+        "href": "#form",
+        "label": "Send a message",
+        "external": false
+      },
+      {
+        "icon": "BookOpen",
+        "title": "Documentation",
+        "text": "Step-by-step guides for installing, activating and setting up every feature and module.",
+        "href": "/docs",
+        "label": "Browse the docs",
+        "external": false
+      }
+    ],
+    "topics": [
+      {
+        "id": "presales",
+        "label": "Question before buying",
+        "tip": "Compare plans, see what is included and read the 30-day money-back terms before you decide.",
+        "links": [
+          {
+            "label": "See pricing",
+            "href": "/pricing"
+          },
+          {
+            "label": "Browse extensions",
+            "href": "/extensions"
+          }
+        ]
+      },
+      {
+        "id": "support",
+        "label": "Technical support",
+        "tip": "Most setup questions are answered in the docs. Every guide has a troubleshooting section.",
+        "links": [
+          {
+            "label": "Search the docs",
+            "href": "/docs"
+          }
+        ]
+      },
+      {
+        "id": "feature",
+        "label": "Feature request",
+        "tip": "Tell us the store problem you want to solve. We are adding more modules over time.",
+        "links": []
+      },
+      {
+        "id": "billing",
+        "label": "License or billing",
+        "tip": "Manage licenses, downloads and invoices from your account.",
+        "links": [
+          {
+            "label": "Open my account",
+            "href": "https://divimise.com/members"
+          }
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "What is Woo Toolbox?",
+        "Woo Toolbox is a WooCommerce extension plugin for Divi. It adds 11 conversion features, such as Buy Now, Variation Swatches, Price Drop and Stock Notifiers, Free Shipping Threshold and Share Cart, plus Divi modules for displaying your products."
+      ],
+      [
+        "What do I need to use it?",
+        "You need WordPress, WooCommerce and the Divi Theme or Divi Builder. Woo Toolbox works with Divi 5. It doesn't replace your design plugins, so you can use it alongside other Divi WooCommerce tools."
+      ],
+      [
+        "Can I turn features on and off?",
+        "Yes. Every feature has its own toggle and settings in the plugin dashboard. Turn on only what your store needs."
+      ],
+      [
+        "Will it slow down my store?",
+        "Woo Toolbox only loads the code for the features you've enabled, so unused features add nothing to your pages. We built it to be lightweight."
+      ],
+      [
+        "Which modules are included?",
+        "Woo Toolbox includes Product Grid and Product Carousel. You use them in the Divi Builder like any other module, with visual controls for layout and styling. We're adding more modules over time."
+      ],
+      [
+        "How do licenses work?",
+        "After purchase you get a license, and you can manage it, download the latest version and see invoices in your account. Licenses are handled securely through Freemius."
+      ],
+      [
+        "Do you offer refunds?",
+        "Yes. If Woo Toolbox isn't right for your store, contact us within 30 days of purchase for a full refund."
+      ],
+      [
+        "How do I get help?",
+        "Start with the documentation, which has setup guides for every feature. If you can't find an answer, send us a message through the contact form and we'll reply within one business day. Live chat isn't available yet."
+      ]
     ]
   }
 }

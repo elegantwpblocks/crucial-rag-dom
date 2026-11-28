@@ -7,7 +7,7 @@
 | 3 | Home: hero, proof, tabbed demos, 11 extensions, 2 modules, reviews slider, CTA (see SPEC-3-RESEARCH.md) | DONE |
 | 4 | Modules + Extensions pages: search, category filter, motion demos, deep links (see SPEC-4-RESEARCH.md) | DONE |
 | 5 | Pricing: exact divimise.com plans + price-comparison section, all content in data.json | DONE |
-| 6 | Docs (13 guides, markdown folders, search, sidebar, TOC) DONE; Contact pending | PARTIAL |
+| 6 | Docs (13 guides, markdown folders, search, sidebar, TOC) + Contact (routed form, FAQ, support cards) | DONE |
 | 7 | Woo Toolbox landing | DONE |
 | 8 | 404 layouts landing | DONE |
 | 9 | SEO (JSON-LD, sitemap, robots) | DONE |

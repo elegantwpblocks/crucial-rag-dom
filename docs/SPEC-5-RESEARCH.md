@@ -12,3 +12,8 @@ Sources (web search, Nov 2026): Freemius pricing-page best practices; Freemius d
 - Money-back badge appears only when refundDays is set (hidden in production by default). Decide the policy in Freemius.
 - Support row says "Docs + contact form" (no priority-support or response-time claims).
 - Correction: earlier copy said "Divi 5 ready" for Woo Toolbox; that was unverified and has been replaced with "Divi builder-native".
+
+# Spec 6 — Docs + Contact: research notes (source: live divimise.com pages fetched 2026-11-28)
+- Contact page on divimise.com: form (name, email, subject, optional message), 3 cards (My Account → /members, Get Support, Documentation), 8-question FAQ, "reply within one business day", "Live chat isn't available yet". No public email address is shown, so none is invented here.
+- Form posts to /api/contact → CONTACT_WEBHOOK_URL (see .env.example). Without it the API returns 503 and the UI shows a friendly retry message (and a fallback email once `contact.email` is set in data.json).
+- Topic select (pre-sales / support / feature / billing) changes the helper tip + links: that is the "intelligent routing" from the brief.
