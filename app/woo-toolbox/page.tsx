@@ -65,7 +65,7 @@ export default function Page() {
 
       <section className="section bg-surface-alt"><div className="container">
         <Head eyebrow="2 Divi modules" title="Product modules built for the Divi Builder" sub="Design your product listings visually, then style every card element." />
-        <div className="mt-12 grid gap-8 md:grid-cols-2">{MODULES.map((m) => <Reveal key={m.slug}><MotionMedia slug={m.slug} ratio={m.slug === 'product-grid' ? '1374/595' : '1286/577'} /><h3 className="mt-4 text-xl font-semibold">{m.name}</h3><p className="text-ink-soft">{m.blurb}</p><Link href={`/docs/module/${m.slug}`} className="mt-2 inline-block text-sm font-semibold text-brand hover:underline">Read the guide →</Link></Reveal>)}</div>
+        <div className="mt-12 grid gap-8 md:grid-cols-2">{MODULES.map((m) => <Reveal key={m.slug}><MotionMedia slug={m.slug} ratio={m.slug === 'product-grid' ? '960/600' : '960/600'} /><h3 className="mt-4 text-xl font-semibold">{m.name}</h3><p className="text-ink-soft">{m.blurb}</p><Link href={`/docs/module/${m.slug}`} className="mt-2 inline-block text-sm font-semibold text-brand hover:underline">Read the guide →</Link></Reveal>)}</div>
       </div></section>
 
       <section id="calculator" className="section scroll-mt-20"><div className="container"><Head eyebrow="ROI calculator" title={W.roi.title} sub={W.roi.sub} /><div className="mt-12"><RoiCalculator /></div></div></section>

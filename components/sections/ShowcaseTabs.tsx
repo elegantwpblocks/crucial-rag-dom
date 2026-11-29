@@ -19,7 +19,7 @@ export function ShowcaseTabs() {
           <button key={s} id={`tab-${s}`} role="tab" aria-selected={a === s} aria-controls="showcase-panel" tabIndex={a === s ? 0 : -1} onKeyDown={(e) => onKey(e, i)} onClick={() => setA(s)}
             className={cn('rounded-full px-4 py-2 text-sm font-semibold transition', a === s ? 'bg-brand text-white shadow-card' : 'bg-white text-ink-soft ring-1 ring-surface-line hover:text-brand')}>{MOTION[s]}</button>))}
       </div>
-      <div id="showcase-panel" role="tabpanel" aria-labelledby={`tab-${a}`} className="mx-auto mt-8 max-w-4xl"><MotionMedia key={a} slug={a} ratio={a.startsWith('product-') ? '1286/577' : undefined} className="animate-[fade_.2s_ease-out]" /></div>
+      <div id="showcase-panel" role="tabpanel" aria-labelledby={`tab-${a}`} className="mx-auto mt-8 max-w-4xl"><MotionMedia key={a} slug={a} ratio={a.startsWith('product-') ? '960/600' : undefined} className="animate-[fade_.2s_ease-out]" /></div>
     </div>
   );
 }

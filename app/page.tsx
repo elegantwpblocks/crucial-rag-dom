@@ -45,7 +45,7 @@ export default function Home() {
       <PriceComparison />
       <section className="section"><div className="container">
         <Head eyebrow="2 modules" title="Design your product listings visually" />
-        <div className="mt-12 grid gap-8 md:grid-cols-2">{MODULES.map((m) => <Reveal key={m.slug}><MotionMedia slug={m.slug} ratio={m.slug === 'product-grid' ? '1374/595' : '1286/577'} /><h3 className="mt-4 text-xl font-semibold">{m.name}</h3><p className="text-ink-soft">{m.blurb}</p></Reveal>)}</div>
+        <div className="mt-12 grid gap-8 md:grid-cols-2">{MODULES.map((m) => <Reveal key={m.slug}><MotionMedia slug={m.slug} ratio={m.slug === 'product-grid' ? '960/600' : '960/600'} /><h3 className="mt-4 text-xl font-semibold">{m.name}</h3><p className="text-ink-soft">{m.blurb}</p></Reveal>)}</div>
         <div className="mt-10 text-center"><Button href="/modules" variant="secondary">Explore modules</Button></div>
       </div></section>
       <Testimonials />

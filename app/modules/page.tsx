@@ -7,8 +7,8 @@ import { MotionMedia } from '@/components/motion/MotionMedia';
 import { CtaBand } from '@/components/sections/CtaBand';
 export const metadata = { title: 'Divi WooCommerce Modules — Product Grid & Carousel', description: 'Design WooCommerce product grids and carousels visually in the Divi builder, with quick view, wishlist, compare and full card-layout control.', alternates: { canonical: '/modules' } };
 const MODS = [
-  { id: 'product-grid', slug: 'product-grid' as const, ratio: '1374/595', name: 'Product Grid', lead: 'A WooCommerce product grid you design visually in Divi.', pts: ['Sale and new badges, star ratings and prices on every card', 'Quick view, wishlist and compare icons on hover', 'Add to cart and Add to compare buttons per card', 'Built-in pagination'] },
-  { id: 'product-carousel', slug: 'product-carousel' as const, ratio: '1286/577', name: 'Product Carousel', lead: 'The same cards as a swipeable slider.', pts: ['Same card design and badges as the grid', 'Slide indicators and swipe on touch screens', 'Select Options for variable products', 'Quick view, wishlist and compare on hover'] },
+  { id: 'product-grid', slug: 'product-grid' as const, ratio: '960/600', name: 'Product Grid', lead: 'A WooCommerce product grid you design visually in Divi.', pts: ['Sale and new badges, star ratings and prices on every card', 'Quick view, wishlist and compare icons on hover', 'Add to cart and Add to compare buttons per card', 'Built-in pagination'] },
+  { id: 'product-carousel', slug: 'product-carousel' as const, ratio: '960/600', name: 'Product Carousel', lead: 'The same cards as a swipeable slider.', pts: ['Same card design and badges as the grid', 'Slide indicators and swipe on touch screens', 'Select Options for variable products', 'Quick view, wishlist and compare on hover'] },
 ];
 /** Only two modules exist today, so this page goes deep on each (no padded catalogue). Alternating layout; copy bullets are taken from the real module screenshots. */
 export default function Page() {
