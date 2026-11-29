@@ -1,5 +1,6 @@
 import Image from 'next/image';
-import { Check } from 'lucide-react';
+import Link from 'next/link';
+import { ArrowRight, Check } from 'lucide-react';
 import { Head } from '@/components/ui/Head';
 import { Reveal } from '@/components/motion/Reveal';
 import { MotionMedia } from '@/components/motion/MotionMedia';
@@ -20,6 +21,13 @@ export default function Page() {
             <Reveal className={i % 2 ? 'lg:order-2' : ''}><h2 className="text-display-md">{m.name}</h2><p className="mt-3 text-lg text-ink-soft">{m.lead}</p><ul className="mt-6 space-y-3">{m.pts.map((p) => <li key={p} className="flex gap-3"><Check className="mt-0.5 h-5 w-5 shrink-0 text-success" aria-hidden="true" /><span>{p}</span></li>)}</ul></Reveal>
             <Reveal delay={0.1}><MotionMedia slug={m.slug} ratio={m.ratio} /></Reveal>
           </div>))}</div>
+        <Reveal className="mt-16">
+          <div className="flex flex-col items-center gap-4 rounded-xl2 border border-dashed border-brand-200 bg-white/60 px-8 py-10 text-center">
+            <span className="eyebrow">Coming soon</span>
+            <p className="max-w-md text-lg text-ink-soft">More Divi WooCommerce modules are in the works. If there is one your store needs, tell us and we will build it next.</p>
+            <Link href="/contact#form" className="group inline-flex items-center gap-1 font-semibold text-brand">Request a module <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" aria-hidden="true" /></Link>
+          </div>
+        </Reveal>
       </div></section>
       <section className="section bg-surface-alt"><div className="container">
         <Head eyebrow="In the Divi builder" title="Pick a card layout, then make it yours" sub="Choose a layout from the module settings and refine colours, spacing and typography." />
