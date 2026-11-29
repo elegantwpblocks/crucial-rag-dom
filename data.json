@@ -374,6 +374,18 @@
       ]
     ]
   },
+  "newsletter": {
+    "eyebrow": "Newsletter",
+    "title": "Divi WooCommerce tips, straight to your inbox",
+    "sub": "New extensions, setup guides and conversion tips for your Divi store. About one email a month.",
+    "label": "Email address",
+    "placeholder": "you@yourstore.com",
+    "button": "Subscribe",
+    "doneTitle": "You're on the list",
+    "doneText": "Check your inbox for a confirmation email.",
+    "note": "One email a month. Unsubscribe anytime.",
+    "formWebhookNote": "Set NEWSLETTER_WEBHOOK_URL (see .env.example)."
+  },
   "wooToolbox": {
     "hero": {
       "eyebrow": "Woo Toolbox for Divi + WooCommerce",

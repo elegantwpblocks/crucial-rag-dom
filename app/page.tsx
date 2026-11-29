@@ -8,13 +8,14 @@ import { Button } from '@/components/ui/Button';
 import { JsonLd } from '@/components/ui/JsonLd';
 import { ShowcaseTabs } from '@/components/sections/ShowcaseTabs';
 import { Testimonials } from '@/components/sections/Testimonials';
+import { Newsletter } from '@/components/sections/Newsletter';
 import { EXTENSIONS, MODULES } from '@/lib/content';
 import { SITE } from '@/lib/site';
 import { PriceComparison } from '@/components/sections/PriceComparison';
 
 export const metadata = { title: { absolute: 'DiviMise: Woo Toolbox for Divi WooCommerce Stores' }, description: SITE.description, alternates: { canonical: '/' } };
 
-/** Section order follows research: Hero → Proof → Showcase → Benefits/Features → Modules → Reviews → single CTA. */
+/** Section order follows research: Hero → Proof → Showcase → Benefits/Features → Modules → Reviews → Newsletter signup. */
 export default function Home() {
   return (
     <>
@@ -48,7 +49,7 @@ export default function Home() {
         <div className="mt-10 text-center"><Button href="/modules" variant="secondary">Explore modules</Button></div>
       </div></section>
       <Testimonials />
-      <section className="section pt-0"><div className="container"><div className="rounded-xl3 bg-brand-gradient p-10 text-center text-white md:p-16"><h2 className="mx-auto max-w-2xl font-display text-display-md !text-white">Give your Divi store the features that convert</h2><Button href="/woo-toolbox" variant="light" size="lg" className="mt-8">Get Woo Toolbox</Button></div></div></section>
+      <Newsletter />
     </>
   );
 }
