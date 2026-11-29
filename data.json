@@ -555,5 +555,84 @@
         "Yes. Every element is editable in the Divi Builder: text, colors, buttons, links and the animation."
       ]
     ]
+  },
+  "footer": {
+    "intro": "DiviMise adds conversion features and product modules to your Divi WooCommerce store, so you can sell more without writing code.",
+    "ctaLabel": "Get Woo Toolbox",
+    "ctaHref": "/pricing",
+    "badges": [
+      {
+        "icon": "ShieldCheck",
+        "text": "30-day money-back guarantee"
+      },
+      {
+        "icon": "Layers",
+        "text": "11 features · 2 modules"
+      },
+      {
+        "icon": "Sparkles",
+        "text": "Native Divi 5 compatibility"
+      }
+    ],
+    "socials": [],
+    "columns": [
+      {
+        "title": "Products",
+        "style": "cards",
+        "links": [
+          {
+            "label": "Woo Toolbox",
+            "href": "/woo-toolbox",
+            "note": "11 WooCommerce features for Divi"
+          },
+          {
+            "label": "404 Free Layouts for Divi 5",
+            "href": "/404-layouts-divi-5",
+            "note": "Animated 404 page layout",
+            "badge": "Free"
+          }
+        ]
+      },
+      {
+        "title": "Resources",
+        "links": [
+          {
+            "label": "Documentation",
+            "href": "/docs"
+          },
+          {
+            "label": "Members Portal",
+            "href": "https://divimise.com/members"
+          },
+          {
+            "label": "Changelog",
+            "href": "https://divimise.com/changelog"
+          },
+          {
+            "label": "Extensions",
+            "href": "/extensions"
+          },
+          {
+            "label": "Modules",
+            "href": "/modules"
+          }
+        ]
+      },
+      {
+        "title": "Company",
+        "links": [
+          {
+            "label": "Privacy Policy",
+            "href": "#"
+          },
+          {
+            "label": "Refund Policy",
+            "href": "#"
+          }
+        ]
+      }
+    ],
+    "copyright": "All rights reserved.",
+    "tagline": "Made for Divi and WooCommerce"
   }
 }
