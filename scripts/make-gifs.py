@@ -6,15 +6,14 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IMG = f"{ROOT}/public/images"; OUT = f"{ROOT}/public/gifs"
 BRAND = (33, 48, 183)
 # slug: (file, target_x, target_y, zoom_on_target)
+# NOTE: 'buy-now' and 'sticky-product' now come from scripts/make-vector-demos.py (vector artwork).
 JOBS = {
- 'buy-now': ('features/04-buy-now.png', 1295, 533, 1.5),
  'variation-swatches': ('features/05-variation-swatches.png', 1100, 381, 1.6),
  'price-drop-notifier': ('features/06-price-drop-notifier.png', 905, 786, 1.5),
  'product-stock-notifier': ('features/07-product-stock-notifier.png', 819, 481, 1.6),
  'live-visitor': ('features/08-live-visitor.png', 905, 590, 1.5),
  'sales-activity-counter': ('features/09-sales-activity-counter.png', 905, 500, 1.5),
  'quantity-progress-bar': ('features/10-quantity-progress-bar.png', 848, 567, 1.5),
- 'sticky-product': ('features/11-sticky-product.png', 1343, 852, 1.4),
  'free-shipping-threshold': ('features/12-free-shipping-threshold.png', 905, 486, 1.5),
  'share-cart': ('features/13-share-cart.png', 1324, 267, 1.6),
  'call-request': ('features/14-call-request.png', 1057, 757, 1.5),
