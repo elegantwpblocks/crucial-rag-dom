@@ -17,7 +17,7 @@ export const EXTENSIONS: Ext[] = [
   { cat: 'Checkout & order value', slug: 'share-cart', name: 'Share Cart', blurb: 'Let customers share a ready-made cart with one click.', icon: Share2, motion: 'share-cart' },
   { cat: 'Lead capture & retention', slug: 'call-request', name: 'Call Request', blurb: 'Collect callback requests by call, SMS or WhatsApp.', icon: PhoneCall, motion: 'call-request' },
 ];
-export const SHOWCASE: MotionSlug[] = ['variation-swatches', 'buy-now', 'quantity-progress-bar', 'sticky-product', 'product-stock-notifier', 'product-carousel'];
+export const SHOWCASE: MotionSlug[] = ['variation-swatches', 'buy-now', 'quantity-progress-bar', 'sticky-product', 'product-stock-notifier', 'share-cart'];
 export const MODULES = [
   { slug: 'product-grid', name: 'Product Grid', blurb: 'Design WooCommerce grids visually in the Divi builder.' },
   { slug: 'product-carousel', name: 'Product Carousel', blurb: 'Swipeable product sliders with full Divi design control.' },
