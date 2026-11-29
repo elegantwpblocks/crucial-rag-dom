@@ -10,7 +10,7 @@ import { cn } from '@/lib/cn';
  * - prefers-reduced-motion: shows poster only. GIF kept as <img> fallback for browsers without WebM.
  * - Hover (pointer devices): translateY(-4px) + shadow-lift, 300ms out-expo.
  */
-export function MotionMedia({ slug, ratio = '1600/1020', className, priority }: { slug: MotionSlug; ratio?: string; className?: string; priority?: boolean }) {
+export function MotionMedia({ slug, ratio = '1600/1020', className, priority, mp4 }: { slug: MotionSlug; ratio?: string; className?: string; priority?: boolean; mp4?: boolean }) {
   const ref = useRef<HTMLVideoElement>(null);
   const [reduced, setReduced] = useState(false);
   useEffect(() => {
@@ -28,6 +28,7 @@ export function MotionMedia({ slug, ratio = '1600/1020', className, priority }: 
       ) : (
         <video ref={ref} muted loop playsInline preload={priority ? 'metadata' : 'none'} poster={`/gifs/${slug}.poster.jpg`} aria-label={label} className="h-full w-full object-cover">
           <source src={`/gifs/${slug}.webm`} type="video/webm" />
+          {mp4 && <source src={`/gifs/${slug}.mp4`} type="video/mp4" />}
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={`/gifs/${slug}.gif`} alt={label} />
         </video>

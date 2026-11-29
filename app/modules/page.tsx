@@ -30,7 +30,7 @@ export default function Page() {
       </div></section>
       <section className="section bg-surface-alt"><div className="container">
         <Head eyebrow="In the Divi builder" title="Pick a card layout, then make it yours" sub="Choose a layout from the module settings and refine colours, spacing and typography." />
-        <Reveal className="mx-auto mt-10 max-w-4xl"><MotionMedia slug="card-layout-tutorial" ratio="16/9" /></Reveal>
+        <Reveal className="mx-auto mt-10 max-w-4xl"><MotionMedia slug="card-layout-tutorial" ratio="16/9" mp4 /></Reveal>
       </div></section>
       <CtaBand />
     </>
