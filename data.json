@@ -273,8 +273,8 @@
         "icon": "LogIn",
         "title": "My Account",
         "text": "Manage your licenses, download the latest version of Woo Toolbox, and view your invoices and billing, all in one place.",
-        "href": "https://divimise.com/members",
-        "label": "Open my account",
+        "href": "https://customers.freemius.com/store/8739/",
+        "label": "Access member area",
         "external": true
       },
       {
