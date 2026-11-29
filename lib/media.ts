@@ -5,5 +5,6 @@ export const MOTION = {
   'quantity-progress-bar': 'Quantity Progress Bar', 'sticky-product': 'Sticky Product', 'free-shipping-threshold': 'Free Shipping Threshold',
   'share-cart': 'Share Cart', 'call-request': 'Call Request', 'product-grid': 'Product Grid', 'product-carousel': 'Product Carousel', '404-layout': '404 page layout',
   'hero-scene': 'Woo Toolbox storefront',
+  'card-layout-tutorial': 'Card layout setting in the Divi builder',
 } as const;
 export type MotionSlug = keyof typeof MOTION;

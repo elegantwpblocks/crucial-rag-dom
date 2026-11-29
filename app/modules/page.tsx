@@ -1,4 +1,3 @@
-import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight, Check } from 'lucide-react';
 import { Head } from '@/components/ui/Head';
@@ -31,7 +30,7 @@ export default function Page() {
       </div></section>
       <section className="section bg-surface-alt"><div className="container">
         <Head eyebrow="In the Divi builder" title="Pick a card layout, then make it yours" sub="Choose a layout from the module settings and refine colours, spacing and typography." />
-        <Reveal className="mx-auto mt-10 max-w-4xl"><Image src="/images/modules/03-card-layout-setting-divi-builder.png" alt="Card layout setting inside the Divi builder module panel" width={1711} height={643} className="rounded-xl2 border border-surface-line bg-white shadow-card" /></Reveal>
+        <Reveal className="mx-auto mt-10 max-w-4xl"><MotionMedia slug="card-layout-tutorial" ratio="16/9" /></Reveal>
       </div></section>
       <CtaBand />
     </>
