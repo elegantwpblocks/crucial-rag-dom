@@ -1,5 +1,4 @@
 import { Head } from '@/components/ui/Head';
-import { Reveal } from '@/components/motion/Reveal';
 import { getLegal } from '@/lib/legal';
 
 const doc = getLegal('terms')!;

@@ -39,6 +39,17 @@ Where the GDPR applies, our legal bases are: performance of a contract (deliveri
 
 We use [Freemius, Inc.](https://freemius.com/) as our [Merchant of Record](https://freemius.com/merchant-of-record/). When you make a purchase, personal data such as your name, email address, billing details, and transaction information is collected by or shared with Freemius and stored to process payments, manage subscriptions and licenses, and provide billing support. For more information about Freemius's data practices and your privacy rights, see the [Freemius Privacy Policy](https://freemius.com/privacy/).
 
+## Refund Policy
+
+If, during the first thirty (30) days following the Purchase date, You experience a defect that makes the Software's material functions unusable, and following Your cooperation with our support team we are unable to resolve it, then following Your request we will issue a full refund of the Purchase price or provide you with replacement, non-defective software. For clarity, any defect or lack of use arising from a conflict or incompatibility with a third party software or services, is not covered by this policy, and nor are missing Software features.
+
+For the avoidance of doubt, the following do **not** constitute a Purchase that would entitle you to another refund right:
+
+1. upgrading an existing Purchase - whether you are upgrading within the same plan (for example, purchasing additional license activations), upgrading from one plan to another plan (for example, from a *'Starter'* account to a *'Professional'* account), or upgrading to a different billing cycle (for example, from *'monthly'* to *'annual'*); or
+2. purchasing a new additional license under a plan.
+
+No refunds are given on renewal payments. The complete refund terms are part of our [Terms & Conditions](/terms).
+
 ## Analytics and cookies
 
 We use two analytics services to understand how visitors use this website:

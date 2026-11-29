@@ -15,7 +15,7 @@ type FooterLink = { label: string; href: string; note?: string; badge?: string }
  * - Layout: 1 col (mobile) → 2 cols (sm, intro spans both) → 4 cols (lg: 1.6fr 1fr 1fr 1fr).
  * - Decoration (aria-hidden): two blurred brand glows, a masked dot texture and an outlined wordmark that bleeds off the bottom edge.
  * - Links: underline slides in on hover (after: pseudo-element, 200ms); external links open in a new tab with an ↗ icon and a screen-reader hint.
- * - '#' links (Privacy / Refund) are intentionally dead placeholders until those pages exist.
+ * - Legal page links (Privacy / Refund / Terms) live in data.json → footer.columns; they point to /privacy-policy, /privacy-policy#refund-policy and /terms.
  */
 function FooterAnchor({ l, className }: { l: FooterLink; className: string }) {
   const ext = isExternal(l.href);

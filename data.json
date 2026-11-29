@@ -602,7 +602,7 @@
           },
           {
             "label": "Members Portal",
-            "href": "https://divimise.com/members"
+            "href": "https://customers.freemius.com/store/8739/login"
           },
           {
             "label": "Changelog",
@@ -623,11 +623,15 @@
         "links": [
           {
             "label": "Privacy Policy",
-            "href": "#"
+            "href": "/privacy-policy"
           },
           {
             "label": "Refund Policy",
-            "href": "#"
+            "href": "/privacy-policy#refund-policy"
+          },
+          {
+            "label": "Terms & Conditions",
+            "href": "/terms"
           }
         ]
       }
