@@ -1,26 +1,25 @@
 'use client';
-import { useState } from 'react';
+import { useMailChimpForm } from 'use-mailchimp-form';
 import { CheckCircle2, Loader2, Send } from 'lucide-react';
 import { Reveal } from '@/components/motion/Reveal';
 import { DATA } from '@/lib/data';
 const C = DATA.newsletter;
+const MAILCHIMP_URL = process.env.NEXT_PUBLIC_MAILCHIMP_ACTION_URL;
 type State = 'idle' | 'sending' | 'done' | 'error';
 /**
  * Final CTA band: brand-gradient panel, copy left, signup card right.
- * Posts to /api/newsletter; `website` is a honeypot field. Status is announced via aria-live.
+ * Posts to the Mailchimp action URL (NEXT_PUBLIC_MAILCHIMP_ACTION_URL); `website` is a honeypot field.
  */
 export function Newsletter() {
-  const [state, setState] = useState<State>('idle'); const [err, setErr] = useState('');
-  async function submit(e: React.FormEvent<HTMLFormElement>) {
-    e.preventDefault(); setState('sending'); setErr('');
+  const { handleSubmit, success, loading, error, message } = useMailChimpForm(MAILCHIMP_URL ?? '');
+  const state: State = success ? 'done' : loading ? 'sending' : error || !MAILCHIMP_URL ? 'error' : 'idle';
+  const err = !MAILCHIMP_URL ? "Subscriptions aren't set up just now. Please try again later." : error ? message : '';
+  function submit(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    if (!MAILCHIMP_URL) return;
     const f = Object.fromEntries(new FormData(e.currentTarget).entries());
-    try {
-      const r = await fetch('/api/newsletter', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(f) });
-      const j = await r.json().catch(() => ({}));
-      if (r.ok) { setState('done'); return; }
-      setErr(j.error === 'not_configured' ? "Subscriptions aren't set up just now. Please try again later." : j.error || 'Something went wrong.');
-    } catch { setErr('Network error. Please try again.'); }
-    setState('error');
+    if (f.website) return;
+    handleSubmit({ EMAIL: String(f.email) });
   }
   return (
     <section className="section pt-0" aria-label="Newsletter">
@@ -37,7 +36,6 @@ export function Newsletter() {
                 <div role="status" className="py-3 text-center">
                   <CheckCircle2 className="mx-auto h-10 w-10 text-success" aria-hidden="true" />
                   <h3 className="mt-3 text-xl font-semibold">{C.doneTitle}</h3>
-                  <p className="mt-1 text-sm text-ink-soft">{C.doneText}</p>
                 </div>
               ) : (
                 <form onSubmit={submit}>

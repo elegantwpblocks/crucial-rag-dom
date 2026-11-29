@@ -6,10 +6,11 @@ import { ChevronDown, ChevronUp, Search, X } from 'lucide-react';
 import type { DocMeta } from '@/lib/docs';
 import { cn } from '@/lib/cn';
 
-type Cat = { id: string; label: string };
+/** `collapsed: true` in data.json → docs.categories starts a section folded. */
+type Cat = { id: string; label: string; collapsed?: boolean };
 
 function DocsNav({ q, hits, cats, path }: { q: string; hits: DocMeta[]; cats: Cat[]; path: string }) {
-  const [closed, setClosed] = useState<Set<string>>(new Set());
+  const [closed, setClosed] = useState<Set<string>>(() => new Set(cats.filter((c) => c.collapsed).map((c) => c.id)));
   const toggle = (id: string) => setClosed((prev) => { const next = new Set(prev); if (next.has(id)) next.delete(id); else next.add(id); return next; });
   return (
     <nav aria-label="Documentation">

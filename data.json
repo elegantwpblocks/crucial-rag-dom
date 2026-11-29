@@ -252,12 +252,14 @@
       {
         "id": "extension",
         "label": "Extensions",
-        "order": 1
+        "order": 1,
+        "collapsed": false
       },
       {
         "id": "module",
         "label": "Modules",
-        "order": 2
+        "order": 2,
+        "collapsed": true
       }
     ]
   },
@@ -382,7 +384,6 @@
     "placeholder": "you@yourstore.com",
     "button": "Subscribe",
     "doneTitle": "You're on the list",
-    "doneText": "Check your inbox for a confirmation email.",
     "note": "One email a month. Unsubscribe anytime.",
     "formWebhookNote": "Set NEWSLETTER_WEBHOOK_URL (see .env.example)."
   },
