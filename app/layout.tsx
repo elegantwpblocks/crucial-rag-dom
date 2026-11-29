@@ -15,6 +15,7 @@ export const metadata: Metadata = {
   description: SITE.description,
   openGraph: { type: 'website', siteName: SITE.name, url: SITE.url, images: [{ url: '/images/products/woo-toolbox-featured-image-1426x796.jpg', width: 1426, height: 796, alt: 'Woo Toolbox for Divi and WooCommerce' }] },
   twitter: { card: 'summary_large_image' },
+  verification: { google: 'zz1VA4LNs3488cTqPVLJBpLrVLBOvXDADqaaxRyDVFU' },
 };
 export const viewport: Viewport = { themeColor: '#2130b7' };
 
