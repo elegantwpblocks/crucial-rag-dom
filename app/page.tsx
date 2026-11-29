@@ -33,7 +33,7 @@ export default function Home() {
       </section>
       <section aria-label="At a glance" className="border-y border-surface-line bg-surface-alt py-8">
         <div className="container grid grid-cols-2 gap-6 text-center md:grid-cols-4">
-          {[[<CountUp key="a" value={11} />, 'Conversion extensions'], [<CountUp key="b" value={2} />, 'Visual Divi modules'], ['Divi', 'Builder-native'], ['WooCommerce', 'Native']].map(([v, l], i) => <div key={i}><p className="font-display text-3xl font-bold text-brand">{v}</p><p className="text-sm text-ink-soft">{l as string}</p></div>)}
+          {[[<CountUp key="a" value={11} />, 'Conversion extensions'], [<CountUp key="b" value={2} />, 'Visual Divi modules'], ['Divi', 'Builder-native'], ['WooCommerce', 'Native']].map(([v, l], i) => <div key={i} className="[container-type:inline-size]"><p className="font-display text-[min(1.875rem,12cqi)] font-bold text-brand">{v}</p><p className="text-sm text-ink-soft">{l as string}</p></div>)}
         </div>
       </section>
       <section className="section"><div className="container"><Head eyebrow="See it work" title="Watch each feature do its job" sub="Real storefront interactions — click by click." /><ShowcaseTabs /></div></section>
