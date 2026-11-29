@@ -7,14 +7,12 @@ IMG = f"{ROOT}/public/images"; OUT = f"{ROOT}/public/gifs"
 BRAND = (33, 48, 183)
 # slug: (file, target_x, target_y, zoom_on_target)
 # NOTE: buy-now / sticky-product (make-vector-demos.py), product-grid / product-carousel (make-module-demos.py),
-# live-visitor / sales-activity-counter (make-counter-demos.py) are vector artwork and no longer generated here.
+# live-visitor / sales-activity-counter (make-counter-demos.py), free-shipping-threshold / share-cart (make-cart-demos.py) are vector artwork and no longer generated here.
 JOBS = {
  'variation-swatches': ('features/05-variation-swatches.png', 1100, 381, 1.6),
  'price-drop-notifier': ('features/06-price-drop-notifier.png', 905, 786, 1.5),
  'product-stock-notifier': ('features/07-product-stock-notifier.png', 819, 481, 1.6),
  'quantity-progress-bar': ('features/10-quantity-progress-bar.png', 848, 567, 1.5),
- 'free-shipping-threshold': ('features/12-free-shipping-threshold.png', 905, 486, 1.5),
- 'share-cart': ('features/13-share-cart.png', 1324, 267, 1.6),
  'call-request': ('features/14-call-request.png', 1057, 757, 1.5),
  'product-grid': ('modules/01-product-grid-frontend.png', 1112, 405, 1.8),
  'product-carousel': ('modules/02-product-carousel-frontend.png', 172, 233, 1.8),
