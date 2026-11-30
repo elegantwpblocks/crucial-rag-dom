@@ -34,7 +34,7 @@ export default function Page() {
       <section className="relative overflow-hidden bg-hero-radial pb-16 pt-32 md:pt-40"><div className="container grid items-center gap-12 lg:grid-cols-2">
         <Reveal>
           <span className="eyebrow">{W.hero.eyebrow}</span>
-          <h1 className="mt-5 text-display-xl">{W.hero.title}</h1>
+          <h1 className="mt-5 text-display-xl">10+ Extensions <br/> Divi 5 Modules <span className="bg-brand-gradient bg-clip-text text-transparent">One Plugin</span></h1>
           <p className="mt-5 max-w-xl text-lg text-ink-soft">{W.hero.sub}</p>
           <ul className="mt-6 space-y-2 text-sm font-medium">{W.hero.bullets.map((b) => <li key={b} className="flex gap-2"><Check className="h-5 w-5 shrink-0 text-success" aria-hidden="true" />{b}</li>)}</ul>
           <div className="mt-8 flex flex-wrap items-center gap-5"><Button href="#pricing" size="lg">Get Woo Toolbox for ${ENTRY_PRICE}</Button><Link href="#features" className="group inline-flex items-center gap-1 font-semibold text-brand">See all 11 features <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" aria-hidden="true" /></Link></div>

@@ -27,7 +27,7 @@ export function PriceComparison() {
                 <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-50 text-brand"><Icon className="h-5 w-5" aria-hidden="true" /></span>
                 <div className="min-w-0 flex-1">
                   <p className="flex flex-wrap gap-1.5">{i.features.map((f) => <span key={f} className="rounded-full bg-brand-50 px-2 py-0.5 text-xs font-semibold text-brand">{f}</span>)}</p>
-                  <a href={i.url} target="_blank" rel="noopener noreferrer nofollow" className="mt-1 flex items-start gap-1 text-sm text-ink-soft hover:text-brand"><span className="min-w-0 break-words">{i.plugin} · {i.vendor}</span><ExternalLink className="mt-1 h-3 w-3 shrink-0" aria-hidden="true" /></a>
+                  <a href={i.url} target="_blank" rel="noopener noreferrer nofollow" className="mt-1 flex items-start gap-1 text-sm text-ink-soft hover:text-brand"><span className="hidden min-w-0 break-words sm:inline">{i.plugin} · {i.vendor}</span><ExternalLink className="mt-1 hidden h-3 w-3 shrink-0 sm:block" aria-hidden="true" /></a>
                 </div>
                 <p className="shrink-0 text-right font-display text-lg font-bold">{C.currency}{i.price}<span className="block text-xs font-medium text-ink-muted">per year</span></p>
               </div>
