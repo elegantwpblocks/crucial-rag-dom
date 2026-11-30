@@ -38,7 +38,7 @@ export default function Page() {
           <p className="mt-5 max-w-xl text-lg text-ink-soft">{W.hero.sub}</p>
           <ul className="mt-6 space-y-2 text-sm font-medium">{W.hero.bullets.map((b) => <li key={b} className="flex gap-2"><Check className="h-5 w-5 shrink-0 text-success" aria-hidden="true" />{b}</li>)}</ul>
           <div className="mt-8 flex flex-wrap items-center gap-5"><Button href="#pricing" size="lg">Get Woo Toolbox for ${ENTRY_PRICE}</Button><Link href="#features" className="group inline-flex items-center gap-1 font-semibold text-brand">See all 11 features <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" aria-hidden="true" /></Link></div>
-          {DATA.promo.enabled && <p className="mt-4 text-sm text-ink-soft">{DATA.promo.label}: use code <b className="rounded bg-white px-1.5 py-0.5 font-mono text-brand">{DATA.promo.code}</b></p>}
+          {DATA.promo.enabled && <p className="mt-4 text-sm text-ink-soft">{DATA.promo.label}: 30% off every plan, applied automatically at checkout.</p>}
         </Reveal>
         <Reveal delay={0.1}><Image src="/images/products/woo-toolbox-featured-image-1426x796.jpg" alt="Woo Toolbox features inside a Divi WooCommerce store" width={1426} height={796} priority className="rounded-xl3 shadow-lift" /></Reveal>
       </div></section>

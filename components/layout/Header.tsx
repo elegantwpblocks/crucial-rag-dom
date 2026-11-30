@@ -35,7 +35,7 @@ export function Header() {
   }, [open]);
 
   return (
-    <header className={cn('fixed inset-x-0 top-0 z-50 transition duration-200', scrolled || open ? 'border-b border-surface-line bg-white/80 backdrop-blur-xl' : 'bg-transparent')}>
+    <header className={cn('fixed inset-x-0 top-[var(--topbar-h,0px)] z-50 transition-all duration-200', scrolled || open ? 'border-b border-surface-line bg-white/80 backdrop-blur-xl' : 'bg-transparent')}>
       <div className="container flex h-16 items-center justify-between">
         <Link href="/" aria-label="DiviMise home"><Image src="/images/brand/logo.png" alt="DiviMise" width={130} height={23} priority /></Link>
         <nav aria-label="Primary" className="hidden items-center gap-1 lg:flex">
@@ -56,7 +56,7 @@ export function Header() {
         </button>
       </div>
       {open && (
-        <nav id="mobile-nav" aria-label="Mobile" className="container flex h-[calc(100dvh-4rem)] flex-col gap-1 pt-4 lg:hidden">
+        <nav id="mobile-nav" aria-label="Mobile" className="container flex h-[calc(100dvh-4rem-var(--topbar-h,0px))] flex-col gap-1 pt-4 lg:hidden">
           {NAV.map((n) => <Link key={n.href} href={n.href} className="rounded-xl px-3 py-3 font-display text-xl font-semibold hover:bg-brand-50">{n.label}</Link>)}
           <Button href="/pricing" size="lg" className="mt-4">Grab Now at ${ENTRY_PRICE}</Button>
         </nav>
