@@ -19,15 +19,15 @@ export function PriceComparison() {
   return (
     <section className="section" aria-labelledby="compare-h"><div className="container">
       <Reveal className="mx-auto max-w-3xl text-center"><span className="eyebrow">{C.eyebrow}</span><h2 id="compare-h" className="mt-4 text-display-lg">{C.title}</h2><p className="mt-4 text-lg text-ink-soft">{C.sub}</p></Reveal>
-      <div className="mt-14 grid gap-8 lg:grid-cols-[1.5fr_1fr] lg:items-start">
+      <div className="mt-14 grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] lg:items-start">
         <ul className="min-w-0 space-y-3">
           {C.items.map((i, n) => { const Icon = ICONS[i.icon] ?? Zap; return (
-            <li key={i.plugin}><Reveal delay={Math.min(n, 5) * 0.04}>
+            <li key={i.plugin} className="min-w-0"><Reveal delay={Math.min(n, 5) * 0.04}>
               <div className="card card-hover flex items-center gap-4 p-4">
                 <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-50 text-brand"><Icon className="h-5 w-5" aria-hidden="true" /></span>
                 <div className="min-w-0 flex-1">
                   <p className="flex flex-wrap gap-1.5">{i.features.map((f) => <span key={f} className="rounded-full bg-brand-50 px-2 py-0.5 text-xs font-semibold text-brand">{f}</span>)}</p>
-                  <a href={i.url} target="_blank" rel="noopener noreferrer nofollow" className="mt-1 flex w-fit max-w-full items-center gap-1 truncate text-sm text-ink-soft hover:text-brand">{i.plugin} · {i.vendor}<ExternalLink className="h-3 w-3 shrink-0" aria-hidden="true" /></a>
+                  <a href={i.url} target="_blank" rel="noopener noreferrer nofollow" className="mt-1 flex items-start gap-1 text-sm text-ink-soft hover:text-brand"><span className="min-w-0 break-words">{i.plugin} · {i.vendor}</span><ExternalLink className="mt-1 h-3 w-3 shrink-0" aria-hidden="true" /></a>
                 </div>
                 <p className="shrink-0 text-right font-display text-lg font-bold">{C.currency}{i.price}<span className="block text-xs font-medium text-ink-muted">per year</span></p>
               </div>

@@ -4,7 +4,7 @@
 
 @layer base {
   html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
-  body { @apply bg-surface text-ink antialiased font-sans; }
+  body { @apply bg-surface text-ink antialiased font-sans; overflow-x: clip; }
   h1, h2, h3, h4 { @apply font-display text-ink; }
   :focus-visible { @apply outline-none ring-2 ring-brand ring-offset-2 ring-offset-white rounded-md; }
   ::selection { background: #c6cdff; }

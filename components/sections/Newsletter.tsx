@@ -25,7 +25,7 @@ export function Newsletter() {
     <section className="section pt-0" aria-label="Newsletter">
       <div className="container">
         <Reveal>
-          <div className="grid gap-10 rounded-xl3 bg-brand-gradient p-8 text-white md:grid-cols-[1.15fr_1fr] md:items-center md:p-12 lg:p-16">
+          <div className="grid grid-cols-1 gap-10 rounded-xl3 bg-brand-gradient p-8 text-white md:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] md:items-center md:p-12 lg:p-16">
             <div>
               <span className="inline-flex items-center rounded-full bg-white/15 px-3 py-1 text-xs font-semibold uppercase tracking-wider">{C.eyebrow}</span>
               <h2 className="mt-4 font-display text-display-md !text-white">{C.title}</h2>

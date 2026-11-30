@@ -29,7 +29,7 @@ export default function Page() {
   return (
     <>
       <JsonLd name="404 Free Layouts for Divi 5" description={L.sub} price="0" />
-      <section className="relative overflow-hidden bg-hero-radial pb-16 pt-32 md:pt-40"><div className="container grid items-center gap-12 lg:grid-cols-[1fr_1.1fr]">
+      <section className="relative overflow-hidden bg-hero-radial pb-16 pt-32 md:pt-40"><div className="container grid grid-cols-1 items-center gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]">
         <Reveal>
           <span className="eyebrow">{L.eyebrow}</span>
           <h1 className="mt-5 text-display-xl">{L.title}</h1>

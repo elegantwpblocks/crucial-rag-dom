@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { Reveal } from '@/components/motion/Reveal';
-import { CountUp } from '@/components/motion/CountUp';
 import { MotionMedia } from '@/components/motion/MotionMedia';
 import { Head } from '@/components/ui/Head';
 import { Button } from '@/components/ui/Button';
@@ -9,6 +8,7 @@ import { JsonLd } from '@/components/ui/JsonLd';
 import { ShowcaseTabs } from '@/components/sections/ShowcaseTabs';
 import { Testimonials } from '@/components/sections/Testimonials';
 import { Newsletter } from '@/components/sections/Newsletter';
+import { AtAGlance } from '@/components/sections/AtAGlance';
 import { EXTENSIONS, MODULES } from '@/lib/content';
 import { SITE } from '@/lib/site';
 import { PriceComparison } from '@/components/sections/PriceComparison';
@@ -21,7 +21,7 @@ export default function Home() {
     <>
       <JsonLd />
       <section className="relative overflow-hidden bg-hero-radial pb-20 pt-32 md:pt-40">
-        <div className="container grid items-center gap-12 lg:grid-cols-[1.05fr_1fr]">
+        <div className="container grid grid-cols-1 items-center gap-12 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)]">
           <Reveal>
             <span className="eyebrow">Woo Toolbox · For Divi + WooCommerce</span>
             <h1 className="mt-5 text-display-xl">Make every Divi product page <span className="bg-brand-gradient bg-clip-text text-transparent">sell harder</span></h1>
@@ -31,11 +31,7 @@ export default function Home() {
           <Reveal delay={0.12}><MotionMedia slug="hero-scene" ratio="960/612" priority className="shadow-lift" /></Reveal>
         </div>
       </section>
-      <section aria-label="At a glance" className="border-y border-surface-line bg-surface-alt py-8">
-        <div className="container grid grid-cols-2 gap-6 text-center md:grid-cols-4">
-          {[[<CountUp key="a" value={11} />, 'Conversion extensions'], [<CountUp key="b" value={2} />, 'Visual Divi modules'], ['Divi', 'Builder-native'], ['WooCommerce', 'Native']].map(([v, l], i) => <div key={i} className="[container-type:inline-size]"><p className="font-display text-[min(1.875rem,12cqi)] font-bold text-brand">{v}</p><p className="text-sm text-ink-soft">{l as string}</p></div>)}
-        </div>
-      </section>
+      <AtAGlance />
       <section className="section"><div className="container"><Head eyebrow="See it work" title="Watch each feature do its job" sub="Real storefront interactions — click by click." /><ShowcaseTabs /></div></section>
       <section className="section bg-surface-alt"><div className="container">
         <Head eyebrow="11 extensions" title="Every nudge a shopper needs, nothing they don’t" sub="Enable only what you use — each feature has its own on/off switch and settings." />

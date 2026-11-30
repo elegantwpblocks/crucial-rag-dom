@@ -34,7 +34,7 @@ export function Footer() {
       <div aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ backgroundImage: 'radial-gradient(rgba(255,255,255,.07) 1px, transparent 1px)', backgroundSize: '24px 24px', WebkitMaskImage: 'linear-gradient(to bottom, #000, transparent 65%)', maskImage: 'linear-gradient(to bottom, #000, transparent 65%)' }} />
 
       <div className="container relative">
-        <div className="grid gap-12 pb-14 pt-16 sm:grid-cols-2 md:pt-20 lg:grid-cols-[1.6fr_1fr_1fr_1fr] lg:gap-10">
+        <div className="grid grid-cols-1 gap-12 pb-14 pt-16 sm:grid-cols-2 md:pt-20 lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)_minmax(0,1fr)_minmax(0,1fr)] lg:gap-10">
           <div className="sm:col-span-2 lg:col-span-1">
             <Link href="/" aria-label="DiviMise home" className="inline-block"><Image src="/images/brand/logo-light.png" alt="DiviMise" width={160} height={29} /></Link>
             <p className="mt-5 max-w-sm text-[15px] leading-relaxed text-white/65">{F.intro}</p>

@@ -638,5 +638,42 @@
     ],
     "copyright": "All rights reserved.",
     "tagline": "Made for Divi and WooCommerce"
+  },
+  "glance": {
+    "title": "Woo Toolbox at a glance",
+    "linkLabel": "Explore every feature",
+    "linkHref": "/extensions",
+    "items": [
+      {
+        "icon": "Layers",
+        "visual": "dots",
+        "value": 11,
+        "label": "Conversion extensions",
+        "text": "Buy Now, swatches, stock urgency, price alerts and more, each with its own switch."
+      },
+      {
+        "icon": "LayoutGrid",
+        "visual": "cards",
+        "value": 2,
+        "label": "Visual Divi modules",
+        "text": "Product Grid and Product Carousel, styled right inside the Divi Builder."
+      },
+      {
+        "icon": "Package",
+        "visual": "stack",
+        "source": "comparison",
+        "value": 10,
+        "label": "Plugins replaced",
+        "text": "The same features would cost {total} a year if bought separately."
+      },
+      {
+        "icon": "ShieldCheck",
+        "visual": "ring",
+        "value": 30,
+        "suffix": "-day",
+        "label": "Money-back guarantee",
+        "text": "Try it risk-free. Every plan is covered."
+      }
+    ]
   }
 }
