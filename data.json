@@ -12,6 +12,9 @@
       "enabled": true,
       "endsAt": "2026-12-07T23:59:59",
       "ctaLabel": "Claim the deal"
+    },
+    "popup": {
+      "enabled": true
     }
   },
   "pricing": {

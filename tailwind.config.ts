@@ -50,6 +50,12 @@ const config: Config = {
         'topbar-in': { from: { transform: 'translateY(-100%)' }, to: { transform: 'translateY(0)' } },
         sheen: { from: { backgroundPosition: '200% 0' }, to: { backgroundPosition: '-200% 0' } },
         tick: { from: { opacity: '0', transform: 'translateY(-5px)' }, to: { opacity: '1', transform: 'translateY(0)' } },
+        'pixel-in': { from: { opacity: '0', transform: 'scale(.3)' }, to: { opacity: '1', transform: 'scale(1)' } },
+        'popup-in': {
+          '0%': { opacity: '0', transform: 'translateY(24px) scale(.95)' },
+          '60%': { opacity: '1', transform: 'translateY(-4px) scale(1.01)' },
+          '100%': { opacity: '1', transform: 'translateY(0) scale(1)' },
+        },
       },
       animation: {
         float: 'float 6s ease-in-out infinite',
@@ -57,6 +63,8 @@ const config: Config = {
         'topbar-in': 'topbar-in .5s cubic-bezier(.16,1,.3,1)',
         sheen: 'sheen 5s linear infinite',
         tick: 'tick .35s cubic-bezier(.16,1,.3,1)',
+        'pixel-in': 'pixel-in .4s cubic-bezier(.16,1,.3,1) both',
+        'popup-in': 'popup-in .45s cubic-bezier(.16,1,.3,1)',
       },
     },
   },

@@ -5,6 +5,7 @@ import './globals.css';
 import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
 import { SaleTopBar } from '@/components/topbars';
+import { ExitIntentPopup } from '@/components/popups';
 import { SITE } from '@/lib/site';
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' });
@@ -47,6 +48,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         <Header />
         <main id="main">{children}</main>
         <Footer />
+        <ExitIntentPopup />
       </body>
     </html>
   );
