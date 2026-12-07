@@ -1,7 +1,7 @@
 {
   "_readme": "Edit this file to change site content without touching code. Prices/plans were copied from divimise.com/pricing on 2026-11-28. Competitor prices were collected from public vendor pages on 2026-11-28 (see each url).",
   "promo": {
-    "enabled": true,
+    "enabled": false,
     "label": "Cyber Monday",
     "headline": "Get 30% OFF Woo Toolbox, every plan",
     "sub": "Limited-time offer. Discount applied automatically at checkout — no code needed.",
@@ -9,7 +9,7 @@
     "ctaHref": "/pricing",
     "topbar": {
       "id": "cyber-monday-2026",
-      "enabled": true,
+      "enabled": false,
       "endsAt": "2026-12-07T23:59:59",
       "ctaLabel": "Claim the deal"
     },

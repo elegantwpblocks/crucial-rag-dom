@@ -44,11 +44,11 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       <body>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ORG_LD) }} />
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[70] focus:rounded-lg focus:bg-brand focus:px-4 focus:py-2 focus:text-white">Skip to content</a>
-        <SaleTopBar />
+        {/* <SaleTopBar /> */}
         <Header />
         <main id="main">{children}</main>
         <Footer />
-        <ExitIntentPopup />
+        {/* <ExitIntentPopup /> */}
       </body>
     </html>
   );
