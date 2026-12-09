@@ -40,7 +40,7 @@ for page, f in sorted(pages.items()):
     elif not 50 <= len(d) <= 175: bad(page, f'description {len(d)} chars (want 50-175)')
     if p.h.count(1) != 1: bad(page, f'{p.h.count(1)} <h1> (want exactly 1)')
     if any(b - a > 1 for a, b in zip(p.h, p.h[1:])): bad(page, 'heading level skipped')
-    exp = 'https://divimise.com' + ('' if page == '/' else page)
+    exp = 'https://www.divimise.com' + ('' if page == '/' else page)
     if not p.canon: bad(page, 'missing canonical')
     elif p.canon.rstrip('/') != exp.rstrip('/') and 'motion-lab' not in page: bad(page, f'canonical {p.canon} != {exp}')
     if not p.meta.get('og:image'): bad(page, 'missing og:image')

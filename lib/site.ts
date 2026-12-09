@@ -1,6 +1,6 @@
 export const SITE = {
   name: 'DiviMise',
-  url: 'https://divimise.com',
+  url: 'https://www.divimise.com',
   tagline: 'Supercharge your Divi WooCommerce store',
   description: 'DiviMise builds premium Divi modules and WooCommerce extensions that turn browsers into buyers — Buy Now, swatches, stock urgency, price-drop alerts and more.',
 };
